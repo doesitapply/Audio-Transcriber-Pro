@@ -1,11 +1,27 @@
-<div align="center">
+# Appellate AI | Forensic Mobile Intelligence
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A world-class, forensic-grade legal strategy suite powered by Google Gemini. This application enables real-time monitoring of courtroom proceedings, automated bias detection, and long-term intelligence gathering of judicial behaviors.
 
-  <h1>Built with AI Studio</h2>
+## 📡 Advanced Feature Set
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Real-Time Objection Engine
+Monitors live audio for potential due process violations, procedural defects, and judicial misconduct. Displays instant HUD alerts with severity levels (Low, Medium, High) to the user during active sessions.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Intelligence Vault (Persistent Memory)
+A cross-session memory bank that indexes legal entities (Judges, Attorneys, Witnesses). It tracks reputation scores, behavior patterns, and notable quotes to build a forensic profile of the court over multiple encounters.
 
-</div>
+### Research Drafting Table
+A centralized environment for evolving legal motions. Users can "clip" evidence directly from transcripts into a master draft, which uses Gemini Pro to refine and structure arguments based on federal appellate standards.
+
+### Forensic Evidence Packet
+One-button export functionality that compiles transcripts, timelines, risk analysis metrics, and strategic insights into professional Markdown, JSON, or Print-ready PDF formats.
+
+## 🛠 Technical Stack
+
+- **Framework**: React 19 + TypeScript
+- **Intelligence**: Gemini 3 Pro (Reasoning) & Gemini 2.5 Flash (Live Diarization)
+- **Design**: "Neural-Glow" Glassmorphism system via Tailwind CSS
+- **Persistence**: Encrypted LocalStorage Vault Indexing
+
+---
+*Authorized for Professional Legal Use | Powered by Google Gemini*
